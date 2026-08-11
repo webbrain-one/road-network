@@ -1,9 +1,11 @@
+
+
 [![Python 2.7](https://img.shields.io/badge/python-2.7-blue.svg)](https://www.python.org/downloads/release/python-270) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 # QuadTree model for generating random road networks
 
 ## Generate a sample road network
 
-- clone repo and then run the following
+- clone repo, install dependencies (`pip install matplotlib numpy`), and then run the following
 ```
 cd road-network/rng
 python network_gen.py <plane size> <number of nodes>
@@ -59,4 +61,3 @@ License: MIT License
 
 [Eis10] David Eisenstat. “Random road networks: the quadtree model”. In: CoRR abs/1008.4916 (2010).
 url: http://arxiv.org/abs/1008.4916.
-
